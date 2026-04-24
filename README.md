@@ -2,16 +2,16 @@
 
 <div align="center">
 
-一个偏向 Vampire Survivors 风格的俯视角生存射击原型项目。  
-当前以浏览器版本为主，开箱即玩，无需前端构建工具。
+一个偏向 Vampire Survivors 风格的俯视角生存射击网页原型项目。  
+开箱即玩，无需前端构建工具。
 
 <p>
   <img src="https://img.shields.io/badge/Vanilla-JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript">
   <img src="https://img.shields.io/badge/HTML5-Canvas-e34f26?style=for-the-badge&logo=html5&logoColor=ffffff" alt="HTML5 Canvas">
   <img src="https://img.shields.io/badge/CSS3-UI-1572b6?style=for-the-badge&logo=css3&logoColor=ffffff" alt="CSS3">
   <img src="https://img.shields.io/badge/Python-Server-3776ab?style=for-the-badge&logo=python&logoColor=ffffff" alt="Python">
-  <img src="https://img.shields.io/badge/Pygame-Prototype-2e7d32?style=for-the-badge&logo=python&logoColor=ffffff" alt="Pygame">
 </p>
+
 
 </div>
 
@@ -19,10 +19,7 @@
 
 `Survivor Game` 是一个以“在不断刷新的敌潮中尽可能活久一点”为核心循环的练手项目，目标是快速验证一套轻量、直接、反馈明确的生存战斗体验。
 
-目前仓库包含两部分：
-
-- `web/`：主线版本，原生 `HTML + CSS + JavaScript` 实现，可直接在浏览器游玩
-- `main.py`：`pygame` 桌面窗口原型，用于快速验证基础运行链路
+当前仓库以浏览器版本为唯一主线，使用原生 `HTML + CSS + JavaScript` 实现，可直接在浏览器游玩。
 
 ## Highlights
 
@@ -69,34 +66,17 @@ http://127.0.0.1:9000
 
 如果 `9000` 端口已被占用，服务会自动尝试后续可用端口，并在终端输出实际地址。
 
-### Run The Pygame Prototype
-
-如果你想启动桌面原型：
-
-```bash
-python3 main.py
-```
-
-安装依赖：
-
-```bash
-pip install -r requirements.txt
-```
-
 ## Project Structure
 
 ```text
 survivor_game/
-├── game/              # Python 版本的角色、敌人、子弹、升级逻辑草稿
 ├── web/               # 浏览器主版本
 │   ├── index.html
 │   ├── style.css
 │   └── game.js
 ├── assets/            # 图片与音效资源目录
-├── main.py            # pygame 原型入口
 ├── server.py          # 本地静态服务器
-├── settings.py        # Python 原型配置
-└── requirements.txt
+└── README.md
 ```
 
 ## Tech Stack
@@ -110,7 +90,6 @@ survivor_game/
 ### Local Tooling
 
 - `Python 3`：启动本地静态服务器
-- `pygame`：桌面窗口原型
 
 ## Why This Repo Exists
 
@@ -119,7 +98,7 @@ survivor_game/
 - 快速迭代战斗手感
 - 低门槛本地试玩
 - 尽量少的运行依赖
-- 从桌面原型过渡到网页版本的实现探索
+- 面向网页版本的直接部署与分享
 
 ## Roadmap
 
@@ -130,18 +109,7 @@ survivor_game/
 - [ ] 增加移动端适配与触屏控制方案
 - [ ] 为 README 补充实机截图或 GIF 演示
 
-## Development Notes
+<p>
+  <img src="./assets/images/屏幕截图94434.png" alt="Survivor Game Screenshot" width="100%">
+</p>
 
-- 浏览器版本当前是仓库里的主要体验入口
-- `requirements.txt` 主要服务于 `pygame` 原型，不是网页版本的必需条件
-- 如果你准备部署到远程机器，只需要保证目标环境能运行 `python3 server.py`
-
-## Contributing
-
-欢迎继续往下扩展玩法、补充美术资源或重构代码结构。  
-如果你准备把它发布到 GitHub，建议优先补上：
-
-- 项目截图或 GIF
-- License
-- 更新日志
-- 更完整的玩法设计说明
